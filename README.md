@@ -4,7 +4,7 @@
 [![CodeQL](https://github.com/AloneRider-pixel/forgeai/actions/workflows/codeql.yml/badge.svg)](https://github.com/AloneRider-pixel/forgeai/actions/workflows/codeql.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Production-oriented platform for pull-request risk analysis, evidence collection, reviewer guidance, governance, and approval-gated automation.
+Platform for pull-request risk analysis, evidence collection, reviewer guidance, governance, and approval-gated automation.
 
 ForgeAI keeps policy decisions deterministic while allowing bounded model assistance for planning and repository context.
 
